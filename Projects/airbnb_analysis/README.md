@@ -11,7 +11,7 @@ Using Python, SQL, and Tableau, an end-to-end data analytics project looks at 10
 
 ### Hosts & Policies
 
-![Hosts and Policies Dashboard](images/Hosts&Policies.png)
+![Hosts and Policies Dashboard](images/Hosts & Policies.png)
 
 ## Business Questions
 
