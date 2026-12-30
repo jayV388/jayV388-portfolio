@@ -7,11 +7,11 @@ Using Python, SQL, and Tableau, an end-to-end data analytics project looks at 10
 **[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/jay.vyas7309/viz/NYCAirbnbAnalysis_17984182259580/Demand)**
 
 ### Demand & Market Analysis
-![Demand Dashboard](Projects/airbnb_analysis/images/Demand.png)
+![Demand Dashboard](images/Demand.png)
 
 ### Hosts & Policies
 
-![Hosts and Policies Dashboard](Projects/airbnb_analysis/images/Hosts&Policies.png)
+![Hosts and Policies Dashboard](images/Hosts&Policies.png)
 
 ## Business Questions
 
